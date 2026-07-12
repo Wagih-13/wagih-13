@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://wagih.site"><img src="https://img.shields.io/badge/Portfolio-wagih.site-FF6B00?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/ahmed-wagih"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="www.linkedin.com/in/ahmed-wagih-72b18329b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:wagiha498@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
